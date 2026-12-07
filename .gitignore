@@ -1,0 +1,13 @@
+# CMake build directories
+/build*/
+
+# Locally downloaded ROCr packages (see README)
+/.deps/
+
+# Assembly and linked code-object artifacts from the manual llvm-mc/ld.lld build
+*.hsaco
+*.o
+
+# Python bytecode
+__pycache__/
+*.pyc
